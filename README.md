@@ -6,7 +6,7 @@ Code, data, trained models and web tool for the study
 All results are for **BNBC 2020 seismic zone 4 and soil type SD**.
 
 - **Web tool:** https://mohi-uddin-bff.github.io/steel-frame-r-factor/
-- **Notebook:** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-USERNAME/steel-frame-r-factor/blob/main/notebooks/R_factor_ML_colab.ipynb)
+- **Notebook:** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mohi-uddin-bff/steel-frame-r-factor/blob/main/notebooks/R_factor_ML_colab.ipynb)
 
 ## What is here
 
