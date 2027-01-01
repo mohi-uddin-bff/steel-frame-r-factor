@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Response modification factors of steel moment and braced frames: code, data, models and web tool"
+type: software
+version: 2.0.0
+date-released: 2026-12-31
+license: MIT
+authors:
+  - family-names: Mohiuddin
+    given-names: "Md."
+  - family-names: Imam
+    given-names: "Md. Hasan"
+  - family-names: Hasan
+    given-names: "K M Tanvir"
+  - family-names: Shuman
+    given-names: "Nur Mohammad"
+  - family-names: Islam
+    given-names: "Ferdous"
+  - family-names: Reza
+    given-names: "Md. Selim"
+  - family-names: Alam
+    given-names: "Rafiul"

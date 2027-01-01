@@ -1,0 +1,10 @@
+# these four are fixed so that the reported numbers and the saved model are reproduced
+scikit-learn==1.9.1
+xgboost==3.5.0
+lightgbm==4.7.0
+shap==0.54.1
+numpy>=2.0
+pandas>=2.2
+scipy>=1.14
+matplotlib>=3.9
+joblib>=1.4
