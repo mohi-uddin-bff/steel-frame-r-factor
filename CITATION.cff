@@ -6,6 +6,7 @@ version: 2.0.0
 date-released: 2026-12-31
 license: MIT
 repository-code: "https://github.com/mohi-uddin-bff/steel-frame-r-factor"
+DOI: 10.5281/zenodo.25863779
 authors:
   - family-names: Mohiuddin
     given-names: "Md."
